@@ -1,0 +1,33 @@
+# ============================
+# The Architect – Git Ignore
+# ============================
+
+# Environment & secrets
+.env
+credentials.json
+token.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Runtime data
+memory.json
+last_report.html
+last_run.log
+logs/
+
+# macOS
+.DS_Store
+._*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
